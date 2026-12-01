@@ -1,24 +1,11 @@
 {
-  "scanned_at_utc": "2026-11-30T13:22:38.290429+00:00",
+  "scanned_at_utc": "2026-12-01T03:58:58.380260+00:00",
   "source": "Binance spot USDT (nicht Bitvavo EUR)",
   "markets_requested": 20,
   "markets_ok": 16,
-  "radar_count": 1,
-  "new_signal_count": 1,
-  "signals": [
-    {
-      "symbol": "RLCUSDT",
-      "source": "Binance spot USDT, NICHT Bitvavo EUR",
-      "candle_time": 1796044500000,
-      "price_usdt": 0.3053,
-      "change24_pct": 5.167,
-      "volume_ratio_24h": 6.282,
-      "prior_6h_high_usdt": 0.3147,
-      "breakout_6h": false,
-      "level": "RADAR_TEST",
-      "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
-    }
-  ],
+  "radar_count": 0,
+  "new_signal_count": 0,
+  "signals": [],
   "errors": [
     {
       "symbol": "ZEUSUSDT",
