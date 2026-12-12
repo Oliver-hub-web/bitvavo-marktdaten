@@ -4966,5 +4966,41 @@
     "breakout_6h": false,
     "level": "RADAR_TEST",
     "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
+  },
+  {
+    "symbol": "RADUSDT",
+    "source": "Binance spot USDT, NICHT Bitvavo EUR",
+    "candle_time": 1797091800000,
+    "price_usdt": 0.144,
+    "change24_pct": 5.109,
+    "volume_ratio_24h": 23.797,
+    "prior_6h_high_usdt": 0.147,
+    "breakout_6h": false,
+    "level": "RADAR_TEST",
+    "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
+  },
+  {
+    "symbol": "GTCUSDT",
+    "source": "Binance spot USDT, NICHT Bitvavo EUR",
+    "candle_time": 1797091800000,
+    "price_usdt": 0.09451,
+    "change24_pct": 0.297,
+    "volume_ratio_24h": 0.098,
+    "prior_6h_high_usdt": 0.09441,
+    "breakout_6h": true,
+    "level": "RADAR_TEST",
+    "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
+  },
+  {
+    "symbol": "WALUSDT",
+    "source": "Binance spot USDT, NICHT Bitvavo EUR",
+    "candle_time": 1797091800000,
+    "price_usdt": 0.01916,
+    "change24_pct": 0.895,
+    "volume_ratio_24h": 0.175,
+    "prior_6h_high_usdt": 0.01911,
+    "breakout_6h": true,
+    "level": "RADAR_TEST",
+    "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
   }
 ]
