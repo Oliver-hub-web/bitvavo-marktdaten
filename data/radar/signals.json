@@ -5002,5 +5002,17 @@
     "breakout_6h": true,
     "level": "RADAR_TEST",
     "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
+  },
+  {
+    "symbol": "WALUSDT",
+    "source": "Binance spot USDT, NICHT Bitvavo EUR",
+    "candle_time": 1797142800000,
+    "price_usdt": 0.01924,
+    "change24_pct": 1.157,
+    "volume_ratio_24h": 3.844,
+    "prior_6h_high_usdt": 0.01936,
+    "breakout_6h": false,
+    "level": "RADAR_TEST",
+    "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
   }
 ]
