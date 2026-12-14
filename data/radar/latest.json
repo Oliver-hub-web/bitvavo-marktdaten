@@ -1,5 +1,5 @@
 {
-  "scanned_at_utc": "2026-12-13T22:05:46.796978+00:00",
+  "scanned_at_utc": "2026-12-14T09:58:03.965952+00:00",
   "source": "Binance spot USDT (nicht Bitvavo EUR)",
   "markets_requested": 20,
   "markets_ok": 16,
@@ -7,13 +7,13 @@
   "new_signal_count": 1,
   "signals": [
     {
-      "symbol": "GNSUSDT",
+      "symbol": "MAGICUSDT",
       "source": "Binance spot USDT, NICHT Bitvavo EUR",
-      "candle_time": 1797199200000,
-      "price_usdt": 0.163,
-      "change24_pct": 0.617,
-      "volume_ratio_24h": 8.338,
-      "prior_6h_high_usdt": 0.174,
+      "candle_time": 1797241800000,
+      "price_usdt": 0.0774,
+      "change24_pct": 7.054,
+      "volume_ratio_24h": 3.111,
+      "prior_6h_high_usdt": 0.0788,
       "breakout_6h": false,
       "level": "RADAR_TEST",
       "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
