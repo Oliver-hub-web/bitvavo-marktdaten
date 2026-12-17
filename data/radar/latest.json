@@ -1,33 +1,21 @@
 {
-  "scanned_at_utc": "2026-12-17T08:37:42.353257+00:00",
+  "scanned_at_utc": "2026-12-17T15:21:46.358277+00:00",
   "source": "Binance spot USDT (nicht Bitvavo EUR)",
   "markets_requested": 20,
   "markets_ok": 16,
-  "radar_count": 2,
-  "new_signal_count": 2,
+  "radar_count": 1,
+  "new_signal_count": 1,
   "signals": [
     {
-      "symbol": "RADUSDT",
+      "symbol": "OSMOUSDT",
       "source": "Binance spot USDT, NICHT Bitvavo EUR",
-      "candle_time": 1797496200000,
-      "price_usdt": 0.127,
-      "change24_pct": 3.252,
-      "volume_ratio_24h": 6.359,
-      "prior_6h_high_usdt": 0.13,
+      "candle_time": 1797520500000,
+      "price_usdt": 0.0233,
+      "change24_pct": 6.881,
+      "volume_ratio_24h": 5.049,
+      "prior_6h_high_usdt": 0.0234,
       "breakout_6h": false,
       "level": "RADAR_TEST",
-      "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
-    },
-    {
-      "symbol": "GNSUSDT",
-      "source": "Binance spot USDT, NICHT Bitvavo EUR",
-      "candle_time": 1797496200000,
-      "price_usdt": 0.172,
-      "change24_pct": 3.614,
-      "volume_ratio_24h": 10.925,
-      "prior_6h_high_usdt": 0.168,
-      "breakout_6h": true,
-      "level": "A_TEST",
       "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
     }
   ],
