@@ -1,24 +1,11 @@
 {
-  "scanned_at_utc": "2026-12-18T19:43:13.430726+00:00",
+  "scanned_at_utc": "2026-12-18T23:06:09.183926+00:00",
   "source": "Binance spot USDT (nicht Bitvavo EUR)",
   "markets_requested": 20,
   "markets_ok": 16,
-  "radar_count": 1,
-  "new_signal_count": 1,
-  "signals": [
-    {
-      "symbol": "IOSTUSDT",
-      "source": "Binance spot USDT, NICHT Bitvavo EUR",
-      "candle_time": 1797622500000,
-      "price_usdt": 0.000536,
-      "change24_pct": 1.132,
-      "volume_ratio_24h": 0.632,
-      "prior_6h_high_usdt": 0.000535,
-      "breakout_6h": true,
-      "level": "RADAR_TEST",
-      "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
-    }
-  ],
+  "radar_count": 0,
+  "new_signal_count": 0,
+  "signals": [],
   "errors": [
     {
       "symbol": "ZEUSUSDT",
