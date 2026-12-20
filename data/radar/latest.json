@@ -1,11 +1,36 @@
 {
-  "scanned_at_utc": "2026-12-20T02:12:02.409746+00:00",
+  "scanned_at_utc": "2026-12-20T08:08:03.357029+00:00",
   "source": "Binance spot USDT (nicht Bitvavo EUR)",
   "markets_requested": 20,
   "markets_ok": 16,
-  "radar_count": 0,
-  "new_signal_count": 0,
-  "signals": [],
+  "radar_count": 2,
+  "new_signal_count": 2,
+  "signals": [
+    {
+      "symbol": "KAIAUSDT",
+      "source": "Binance spot USDT, NICHT Bitvavo EUR",
+      "candle_time": 1797753600000,
+      "price_usdt": 0.02844,
+      "change24_pct": 1.499,
+      "volume_ratio_24h": 3.465,
+      "prior_6h_high_usdt": 0.02847,
+      "breakout_6h": false,
+      "level": "RADAR_TEST",
+      "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
+    },
+    {
+      "symbol": "STRKUSDT",
+      "source": "Binance spot USDT, NICHT Bitvavo EUR",
+      "candle_time": 1797753600000,
+      "price_usdt": 0.05083,
+      "change24_pct": 11.543,
+      "volume_ratio_24h": 3.855,
+      "prior_6h_high_usdt": 0.05197,
+      "breakout_6h": false,
+      "level": "RADAR_TEST",
+      "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
+    }
+  ],
   "errors": [
     {
       "symbol": "ZEUSUSDT",

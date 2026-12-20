@@ -5266,5 +5266,29 @@
     "breakout_6h": false,
     "level": "RADAR_TEST",
     "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
+  },
+  {
+    "symbol": "KAIAUSDT",
+    "source": "Binance spot USDT, NICHT Bitvavo EUR",
+    "candle_time": 1797753600000,
+    "price_usdt": 0.02844,
+    "change24_pct": 1.499,
+    "volume_ratio_24h": 3.465,
+    "prior_6h_high_usdt": 0.02847,
+    "breakout_6h": false,
+    "level": "RADAR_TEST",
+    "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
+  },
+  {
+    "symbol": "STRKUSDT",
+    "source": "Binance spot USDT, NICHT Bitvavo EUR",
+    "candle_time": 1797753600000,
+    "price_usdt": 0.05083,
+    "change24_pct": 11.543,
+    "volume_ratio_24h": 3.855,
+    "prior_6h_high_usdt": 0.05197,
+    "breakout_6h": false,
+    "level": "RADAR_TEST",
+    "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
   }
 ]
