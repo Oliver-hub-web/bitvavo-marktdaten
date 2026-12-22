@@ -5314,5 +5314,101 @@
     "breakout_6h": false,
     "level": "RADAR_TEST",
     "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
+  },
+  {
+    "symbol": "RLCUSDT",
+    "source": "Binance spot USDT, NICHT Bitvavo EUR",
+    "candle_time": 1797978000000,
+    "price_usdt": 0.2982,
+    "change24_pct": 7.459,
+    "volume_ratio_24h": 0.126,
+    "prior_6h_high_usdt": 0.2966,
+    "breakout_6h": true,
+    "level": "RADAR_TEST",
+    "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
+  },
+  {
+    "symbol": "METUSDT",
+    "source": "Binance spot USDT, NICHT Bitvavo EUR",
+    "candle_time": 1797978000000,
+    "price_usdt": 0.1647,
+    "change24_pct": 6.258,
+    "volume_ratio_24h": 9.466,
+    "prior_6h_high_usdt": 0.1636,
+    "breakout_6h": true,
+    "level": "A_TEST",
+    "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
+  },
+  {
+    "symbol": "OGNUSDT",
+    "source": "Binance spot USDT, NICHT Bitvavo EUR",
+    "candle_time": 1797978000000,
+    "price_usdt": 0.01715,
+    "change24_pct": 4.446,
+    "volume_ratio_24h": 0.218,
+    "prior_6h_high_usdt": 0.01707,
+    "breakout_6h": true,
+    "level": "RADAR_TEST",
+    "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
+  },
+  {
+    "symbol": "KAIAUSDT",
+    "source": "Binance spot USDT, NICHT Bitvavo EUR",
+    "candle_time": 1797978000000,
+    "price_usdt": 0.02652,
+    "change24_pct": 5.405,
+    "volume_ratio_24h": 3.293,
+    "prior_6h_high_usdt": 0.02638,
+    "breakout_6h": true,
+    "level": "A_TEST",
+    "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
+  },
+  {
+    "symbol": "RSRUSDT",
+    "source": "Binance spot USDT, NICHT Bitvavo EUR",
+    "candle_time": 1797978000000,
+    "price_usdt": 0.001,
+    "change24_pct": 7.066,
+    "volume_ratio_24h": 3.628,
+    "prior_6h_high_usdt": 0.000997,
+    "breakout_6h": true,
+    "level": "A_TEST",
+    "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
+  },
+  {
+    "symbol": "OSMOUSDT",
+    "source": "Binance spot USDT, NICHT Bitvavo EUR",
+    "candle_time": 1797978000000,
+    "price_usdt": 0.0231,
+    "change24_pct": 7.944,
+    "volume_ratio_24h": 4.126,
+    "prior_6h_high_usdt": 0.023,
+    "breakout_6h": true,
+    "level": "A_TEST",
+    "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
+  },
+  {
+    "symbol": "WALUSDT",
+    "source": "Binance spot USDT, NICHT Bitvavo EUR",
+    "candle_time": 1797978000000,
+    "price_usdt": 0.02072,
+    "change24_pct": 6.148,
+    "volume_ratio_24h": 3.851,
+    "prior_6h_high_usdt": 0.02061,
+    "breakout_6h": true,
+    "level": "A_TEST",
+    "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
+  },
+  {
+    "symbol": "IOSTUSDT",
+    "source": "Binance spot USDT, NICHT Bitvavo EUR",
+    "candle_time": 1797978000000,
+    "price_usdt": 0.000532,
+    "change24_pct": 5.347,
+    "volume_ratio_24h": 3.883,
+    "prior_6h_high_usdt": 0.00053,
+    "breakout_6h": true,
+    "level": "A_TEST",
+    "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
   }
 ]
