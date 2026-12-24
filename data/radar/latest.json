@@ -1,5 +1,5 @@
 {
-  "scanned_at_utc": "2026-12-24T01:45:43.604560+00:00",
+  "scanned_at_utc": "2026-12-24T07:55:11.713029+00:00",
   "source": "Binance spot USDT (nicht Bitvavo EUR)",
   "markets_requested": 20,
   "markets_ok": 16,
@@ -7,14 +7,14 @@
   "new_signal_count": 1,
   "signals": [
     {
-      "symbol": "LUMIAUSDT",
+      "symbol": "METUSDT",
       "source": "Binance spot USDT, NICHT Bitvavo EUR",
-      "candle_time": 1798076400000,
-      "price_usdt": 0.0327,
-      "change24_pct": 3.481,
-      "volume_ratio_24h": 3.199,
-      "prior_6h_high_usdt": 0.0336,
-      "breakout_6h": false,
+      "candle_time": 1798098300000,
+      "price_usdt": 0.1593,
+      "change24_pct": 2.973,
+      "volume_ratio_24h": 1.273,
+      "prior_6h_high_usdt": 0.1592,
+      "breakout_6h": true,
       "level": "RADAR_TEST",
       "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
     }
