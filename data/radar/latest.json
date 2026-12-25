@@ -1,11 +1,60 @@
 {
-  "scanned_at_utc": "2026-12-25T07:04:45.909211+00:00",
+  "scanned_at_utc": "2026-12-25T14:41:02.490010+00:00",
   "source": "Binance spot USDT (nicht Bitvavo EUR)",
   "markets_requested": 20,
   "markets_ok": 16,
-  "radar_count": 0,
-  "new_signal_count": 0,
-  "signals": [],
+  "radar_count": 4,
+  "new_signal_count": 4,
+  "signals": [
+    {
+      "symbol": "RLCUSDT",
+      "source": "Binance spot USDT, NICHT Bitvavo EUR",
+      "candle_time": 1798209300000,
+      "price_usdt": 0.2962,
+      "change24_pct": 0.475,
+      "volume_ratio_24h": 4.732,
+      "prior_6h_high_usdt": 0.3059,
+      "breakout_6h": false,
+      "level": "RADAR_TEST",
+      "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
+    },
+    {
+      "symbol": "MAGICUSDT",
+      "source": "Binance spot USDT, NICHT Bitvavo EUR",
+      "candle_time": 1798209300000,
+      "price_usdt": 0.0787,
+      "change24_pct": 8.852,
+      "volume_ratio_24h": 10.311,
+      "prior_6h_high_usdt": 0.0789,
+      "breakout_6h": false,
+      "level": "RADAR_TEST",
+      "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
+    },
+    {
+      "symbol": "OSMOUSDT",
+      "source": "Binance spot USDT, NICHT Bitvavo EUR",
+      "candle_time": 1798209300000,
+      "price_usdt": 0.023,
+      "change24_pct": 0.877,
+      "volume_ratio_24h": 10.035,
+      "prior_6h_high_usdt": 0.0232,
+      "breakout_6h": false,
+      "level": "RADAR_TEST",
+      "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
+    },
+    {
+      "symbol": "CTKUSDT",
+      "source": "Binance spot USDT, NICHT Bitvavo EUR",
+      "candle_time": 1798209300000,
+      "price_usdt": 0.0635,
+      "change24_pct": 0.794,
+      "volume_ratio_24h": 3.263,
+      "prior_6h_high_usdt": 0.0641,
+      "breakout_6h": false,
+      "level": "RADAR_TEST",
+      "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
+    }
+  ],
   "errors": [
     {
       "symbol": "ZEUSUSDT",
