@@ -5710,5 +5710,41 @@
     "breakout_6h": true,
     "level": "RADAR_TEST",
     "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
+  },
+  {
+    "symbol": "RLCUSDT",
+    "source": "Binance spot USDT, NICHT Bitvavo EUR",
+    "candle_time": 1798582800000,
+    "price_usdt": 0.2743,
+    "change24_pct": 0.0,
+    "volume_ratio_24h": 3.841,
+    "prior_6h_high_usdt": 0.274,
+    "breakout_6h": true,
+    "level": "A_TEST",
+    "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
+  },
+  {
+    "symbol": "LUMIAUSDT",
+    "source": "Binance spot USDT, NICHT Bitvavo EUR",
+    "candle_time": 1798582800000,
+    "price_usdt": 0.0318,
+    "change24_pct": 1.597,
+    "volume_ratio_24h": 0.095,
+    "prior_6h_high_usdt": 0.0317,
+    "breakout_6h": true,
+    "level": "RADAR_TEST",
+    "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
+  },
+  {
+    "symbol": "RSRUSDT",
+    "source": "Binance spot USDT, NICHT Bitvavo EUR",
+    "candle_time": 1798582800000,
+    "price_usdt": 0.000908,
+    "change24_pct": 1.794,
+    "volume_ratio_24h": 4.702,
+    "prior_6h_high_usdt": 0.00091,
+    "breakout_6h": false,
+    "level": "RADAR_TEST",
+    "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
   }
 ]

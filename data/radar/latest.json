@@ -1,20 +1,44 @@
 {
-  "scanned_at_utc": "2026-12-29T16:50:18.491516+00:00",
+  "scanned_at_utc": "2026-12-29T22:29:20.651184+00:00",
   "source": "Binance spot USDT (nicht Bitvavo EUR)",
   "markets_requested": 20,
   "markets_ok": 16,
-  "radar_count": 1,
-  "new_signal_count": 1,
+  "radar_count": 3,
+  "new_signal_count": 3,
   "signals": [
     {
-      "symbol": "WALUSDT",
+      "symbol": "RLCUSDT",
       "source": "Binance spot USDT, NICHT Bitvavo EUR",
-      "candle_time": 1798562400000,
-      "price_usdt": 0.01847,
-      "change24_pct": 1.428,
-      "volume_ratio_24h": 1.798,
-      "prior_6h_high_usdt": 0.01845,
+      "candle_time": 1798582800000,
+      "price_usdt": 0.2743,
+      "change24_pct": 0.0,
+      "volume_ratio_24h": 3.841,
+      "prior_6h_high_usdt": 0.274,
       "breakout_6h": true,
+      "level": "A_TEST",
+      "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
+    },
+    {
+      "symbol": "LUMIAUSDT",
+      "source": "Binance spot USDT, NICHT Bitvavo EUR",
+      "candle_time": 1798582800000,
+      "price_usdt": 0.0318,
+      "change24_pct": 1.597,
+      "volume_ratio_24h": 0.095,
+      "prior_6h_high_usdt": 0.0317,
+      "breakout_6h": true,
+      "level": "RADAR_TEST",
+      "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
+    },
+    {
+      "symbol": "RSRUSDT",
+      "source": "Binance spot USDT, NICHT Bitvavo EUR",
+      "candle_time": 1798582800000,
+      "price_usdt": 0.000908,
+      "change24_pct": 1.794,
+      "volume_ratio_24h": 4.702,
+      "prior_6h_high_usdt": 0.00091,
+      "breakout_6h": false,
       "level": "RADAR_TEST",
       "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
     }
