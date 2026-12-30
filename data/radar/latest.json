@@ -1,5 +1,5 @@
 {
-  "scanned_at_utc": "2026-12-30T17:39:58.448787+00:00",
+  "scanned_at_utc": "2026-12-30T22:57:43.876468+00:00",
   "source": "Binance spot USDT (nicht Bitvavo EUR)",
   "markets_requested": 20,
   "markets_ok": 16,
@@ -7,13 +7,13 @@
   "new_signal_count": 1,
   "signals": [
     {
-      "symbol": "RSRUSDT",
+      "symbol": "CTKUSDT",
       "source": "Binance spot USDT, NICHT Bitvavo EUR",
-      "candle_time": 1798651800000,
-      "price_usdt": 0.000927,
-      "change24_pct": 2.205,
-      "volume_ratio_24h": 4.758,
-      "prior_6h_high_usdt": 0.000952,
+      "candle_time": 1798671000000,
+      "price_usdt": 0.0716,
+      "change24_pct": 7.994,
+      "volume_ratio_24h": 25.461,
+      "prior_6h_high_usdt": 0.0718,
       "breakout_6h": false,
       "level": "RADAR_TEST",
       "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
