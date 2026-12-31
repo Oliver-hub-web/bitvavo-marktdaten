@@ -1,5 +1,5 @@
 {
-  "scanned_at_utc": "2026-12-31T03:25:41.902843+00:00",
+  "scanned_at_utc": "2026-12-31T11:23:54.530600+00:00",
   "source": "Binance spot USDT (nicht Bitvavo EUR)",
   "markets_requested": 20,
   "markets_ok": 16,
@@ -7,13 +7,13 @@
   "new_signal_count": 1,
   "signals": [
     {
-      "symbol": "OSMOUSDT",
+      "symbol": "RLCUSDT",
       "source": "Binance spot USDT, NICHT Bitvavo EUR",
-      "candle_time": 1798687200000,
-      "price_usdt": 0.023,
-      "change24_pct": 5.023,
-      "volume_ratio_24h": 6.693,
-      "prior_6h_high_usdt": 0.0237,
+      "candle_time": 1798715700000,
+      "price_usdt": 0.2868,
+      "change24_pct": 0.632,
+      "volume_ratio_24h": 3.29,
+      "prior_6h_high_usdt": 0.2944,
       "breakout_6h": false,
       "level": "RADAR_TEST",
       "note": "Experimentell; keine Kaufempfehlung; EUR-Preis nicht bestaetigt"
